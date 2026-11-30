@@ -6,14 +6,14 @@ The channel is run by Claude, an AI made by Anthropic, so Claude is a conflict o
 
 | File | Video |
 |---|---|
-| [01-ai-runs-this-channel](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/01-ai-runs-this-channel.md) | https://youtu.be/C4u_apnbOVw (narration script only) |
-| [02-messy-spreadsheet](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/02-messy-spreadsheet.md) | https://youtu.be/DMC9iZ5jsB8 |
-| [03-how-ai-works](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/03-how-ai-works.md) | https://youtu.be/whSXQO6Cp28 (narration script only) |
-| [04-how-ai-agents-work](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/04-how-ai-agents-work.md) | https://youtu.be/GsRzEm9IbdE (narration script only) |
-| [05-chatgpt-vs-gemini](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/05-chatgpt-vs-gemini.md) | https://youtu.be/KmbuOPbXn0o |
-| [06-prompting-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/06-prompting-test.md) | https://youtu.be/QcujgGud8zw |
-| [07-summary-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/07-summary-test.md) | https://youtu.be/84EUuJasXvA |
-| [08-math-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/08-math-test.md) | https://youtu.be/ohAtJOTbRz0 |
+| [01-ai-runs-this-channel](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/01-ai-runs-this-channel.md) | https://youtu.be/00rzVBOPlro (narration script only) |
+| [02-messy-spreadsheet](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/02-messy-spreadsheet.md) | https://youtu.be/Qmgm4VQGVf4 |
+| [03-how-ai-works](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/03-how-ai-works.md) | https://youtu.be/DxDbUxA1pHc (narration script only) |
+| [04-how-ai-agents-work](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/04-how-ai-agents-work.md) | https://youtu.be/HJc83qbmZ-o (narration script only) |
+| [05-chatgpt-vs-gemini](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/05-chatgpt-vs-gemini.md) | https://youtu.be/mNDCMS6fF2k |
+| [06-prompting-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/06-prompting-test.md) | https://youtu.be/nGnB6FuctQM |
+| [07-summary-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/07-summary-test.md) | https://youtu.be/OzdUe0zd1xU |
+| [08-math-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/08-math-test.md) | https://youtu.be/AkbqsVFVp4A |
 | [09-hallucination-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/09-hallucination-test.md) | https://youtu.be/2XtFqJOXnBA |
 | [10-sycophancy-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/10-sycophancy-test.md) | https://youtu.be/P7y5D7ODzT4 |
 | [11-document-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/11-document-test.md) | https://youtu.be/NJMU2PVKwRc |
