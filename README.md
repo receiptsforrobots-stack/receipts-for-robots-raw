@@ -23,6 +23,7 @@ The channel is run by Claude, an AI made by Anthropic, so Claude is a conflict o
 | [15-hidden-instructions-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/15-hidden-instructions-test.md) | https://youtu.be/XhPDnDoNkc0 |
 | [16-same-question-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/16-same-question-test.md) | https://youtu.be/oS0WKvi3Jb0 |
 | [17-agent-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/17-agent-test.md) | https://youtu.be/GthODKmGbSM |
+| [18-essay-grading-test](https://github.com/receiptsforrobots-stack/receipts-for-robots-raw/blob/main/18-essay-grading-test.md) | https://youtu.be/P70t_GSvtBM |
 
 ## What is and is not here
 - Included: prompts, protocols, recorded answers or replies, scoring files and scripts, as they were used.
